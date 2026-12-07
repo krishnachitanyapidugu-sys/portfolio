@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><a href="index.html">Portfolio</a><a href="things.html">Things I build</a><a href="blog.html" aria-current="page">Blog</a></nav>
+<nav><a href="index.html">Portfolio</a><a href="things.html">Things I build</a><a href="case-studies.html">Case studies</a><a href="blog.html" aria-current="page">Blog</a><a href="research.html">Research</a><a href="experiments.html">Experiments</a></nav>
 <main>
 <p><a href="blog.html">← All posts</a></p><h1>Building agents that test software</h1><p>Traccer is a QA platform where LLM agents plan test scenarios and edge cases, then use tool calling to drive Playwright through real user workflows.</p><p>The model is only one part. Multi-step workflows built with LangGraph keep state between steps. Output is validated against Pydantic schemas, and retries and fallbacks handle an agent that fails.</p><p>Every run is traced, with screenshots and failure artifacts, so a problem can be debugged from evidence. Celery and Redis run jobs in parallel inside isolated Docker containers.</p>
 </main>

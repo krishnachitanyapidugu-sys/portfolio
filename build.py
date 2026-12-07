@@ -18,7 +18,7 @@ def page(file,title,body):
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><a href="index.html"{cur("index.html")}>Portfolio</a><a href="things.html"{cur("things.html")}>Things I build</a><a href="blog.html"{cur("blog.html")}>Blog</a></nav>
+<nav><a href="index.html"{cur("index.html")}>Portfolio</a><a href="things.html"{cur("things.html")}>Things I build</a><a href="case-studies.html"{cur("case-studies.html")}>Case studies</a><a href="blog.html"{cur("blog.html")}>Blog</a><a href="research.html"{cur("research.html")}>Research</a><a href="experiments.html"{cur("experiments.html")}>Experiments</a></nav>
 <main>
 {body}
 </main>
@@ -101,3 +101,6 @@ APPS=[
 page("things.html",f"Things I build · {NAME}",'<h1>Things I build</h1><p class="lead">Apps I’ve made and published on Google Play.</p>'+"".join(
 f'''<article class="app"><img src="{icon}" alt="" width="72" height="72"><div><h3>{n.replace("&","&amp;")}</h3><p>{line}</p><ul>{"".join(f"<li>{d}</li>" for d in ds)}</ul><a class="button" href="https://play.google.com/store/apps/details?id={i}">Get it on Google Play</a></div></article>'''
 for n,i,icon,line,ds in APPS))
+
+import content
+content.build(page, NAME, POSTS)
