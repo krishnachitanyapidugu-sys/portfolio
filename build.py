@@ -1,7 +1,7 @@
 # Rebuild the pages after editing: python build.py
 EMAIL="v.krishna.chaitanya.pidugu@gmail.com"
 LINKEDIN="https://www.linkedin.com/in/pidugu-venkata-krishna-chaitanya-b55690319/"
-GITHUB="https://github.com/vkrishnachaitanyapidugu-source"
+GITHUB="https://github.com/krishnachitanyapidugu-sys"
 DSA="https://takeuforward.org/profile/chaitanya2001pidugu"
 NAME="Krishna Chaitanya"
 
