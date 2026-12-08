@@ -98,7 +98,12 @@ APPS=[
 "AI-powered flashcards that turn your notes into study decks.",
 ["Generates cards from notes and learning material","Spaced repetition to help you remember longer","Study streaks and progress tracking"]),
 ]
-page("things.html",f"Things I build · {NAME}",'<h1>Things I build</h1><p class="lead">Apps I’ve made and published on Google Play.</p>'+"".join(
+page("things.html",f"Things I build · {NAME}",'<h1>Things I build</h1><p class="lead">Apps and games I’ve made.</p>'
+'<article class="app"><img src="daily-depot.png" alt="" width="72" height="72"><div><h3>Daily Depot</h3>'
+'<p>A 3D parking puzzle inside a Reddit post, with a new lot every day. Submitted to Reddit’s Game of the Day Hackathon, December 2026.</p>'
+'<ul><li>The same daily puzzle for everyone, always solvable</li><li>Daily leaderboard and streaks</li><li>Built with TypeScript, Three.js, React and Devvit</li></ul>'
+'<a class="button" href="https://www.reddit.com/r/bus_parking_schoo_dev/s/EmaJpCCdNo">Play on Reddit</a> '
+'<a href="https://youtube.com/shorts/3DNCECL0qK0">Watch the demo</a></div></article>'+"".join(
 f'''<article class="app"><img src="{icon}" alt="" width="72" height="72"><div><h3>{n.replace("&","&amp;")}</h3><p>{line}</p><ul>{"".join(f"<li>{d}</li>" for d in ds)}</ul><a class="button" href="https://play.google.com/store/apps/details?id={i}">Get it on Google Play</a></div></article>'''
 for n,i,icon,line,ds in APPS))
 
