@@ -99,6 +99,10 @@ APPS=[
 ["Generates cards from notes and learning material","Spaced repetition to help you remember longer","Study streaks and progress tracking"]),
 ]
 page("things.html",f"Things I build · {NAME}",'<h1>Things I build</h1><p class="lead">Apps and games I’ve made.</p>'
+'<article class="app"><img src="geomind.png" alt="" width="72" height="72"><div><h3>GeoMind</h3>'
+'<p>A daily geography game inside a Reddit post: read a clue, drop a pin on the map and compare scores. Built for Reddit’s Game of the Day Hackathon.</p>'
+'<ul><li>Five new places every day, with streaks and leaderboards</li><li>150+ endless levels and community-made quizzes</li><li>Built with TypeScript, React, d3-geo and Devvit</li></ul>'
+'<a class="button" href="https://www.reddit.com/r/geomindgame_dev/">Play on Reddit</a></div></article>'
 '<article class="app"><img src="daily-depot.png" alt="" width="72" height="72"><div><h3>Daily Depot</h3>'
 '<p>A 3D parking puzzle inside a Reddit post, with a new lot every day. Submitted to Reddit’s Game of the Day Hackathon, December 2026.</p>'
 '<ul><li>The same daily puzzle for everyone, always solvable</li><li>Daily leaderboard and streaks</li><li>Built with TypeScript, Three.js, React and Devvit</li></ul>'
